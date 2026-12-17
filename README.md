@@ -47,24 +47,24 @@ Aplicativo de adoção responsável de animais, com questionário de compatibili
 Projeto acadêmico de e-commerce e logística para supermercados. Atuação no levantamento de requisitos, Matriz CSD, prototipação e planejamento de dados.
 
 
-Métodos ágeis · Requisitos · Prototipação
+`Métodos ágeis` · `Requisitos` · `Prototipação`
 
 ### 🍰 [Doces Artesanais](https://github.com/YasmimPacheco/DocesArtesanais)
 Catálogo web de doces, com categorias, busca, carrossel e páginas de produtos.
 
 
-HTML · CSS · JavaScript
+`HTML` · `CSS` · `JavaScript`
 
 ### 🔐 [Login](https://github.com/YasmimPacheco/Login)
 Protótipo educacional de interface de login e cadastro, com validação demonstrativa no navegador.
 
-HTML · CSS · JavaScript
+`HTML` · `CSS` · `JavaScript`
 
 ## 📈 Minha atividade no GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YasmimPacheco&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas do GitHub de Yasmim" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasmimPacheco&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true&amp;locale=pt-br" alt="Linguagens mais utilizadas nos repositórios do GitHub" width="40%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YasmimPacheco&amp;show_icons=true&amp;hide_rank=true&amp;theme=tokyonight&amp;bg_color=191D2E&amp;title_color=C9A6FF&amp;text_color=E6E9F0&amp;icon_color=68D9DE&amp;hide_border=true&amp;locale=pt-br" alt="Estatísticas do GitHub de Yasmim" width="400" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasmimPacheco&amp;layout=compact&amp;theme=tokyonight&amp;bg_color=191D2E&amp;title_color=C9A6FF&amp;text_color=E6E9F0&amp;icon_color=68D9DE&amp;hide_border=true&amp;locale=pt-br" alt="Linguagens mais utilizadas nos repositórios do GitHub" width="310" />
 </p>
 
 ---
