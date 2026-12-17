@@ -60,6 +60,14 @@ Protótipo educacional de interface de login e cadastro, com validação demonst
 
 `HTML` · `CSS` · `JavaScript`
 
+### 💅 Younique — Nail Concept
+Projeto em desenvolvimento de uma solução digital voltada ao segmento de nail design, com foco na organização de serviços e agendamentos.
+
+`Projeto em andamento` · `Gestão de agendamentos` · 🔒 **Repositório privado**
+
+🌐 [Acessar o site na Vercel](https://youniquenailconcept-web.vercel.app)
+
+
 ## 📈 Minha atividade no GitHub
 
 <p align="center">
