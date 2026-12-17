@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title desc">
+  <title id="title">Yasmim Pacheco</title>
+  <desc id="desc">Engenharia de Software, desenvolvimento, dados e projetos.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10182C"/><stop offset="1" stop-color="#392650"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#C9A6FF"/><stop offset="1" stop-color="#68D9DE"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#ffffff" stroke-opacity=".05" fill="none"/></pattern>
+  </defs>
+  <rect width="1000" height="270" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="270" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#BCA8F3" stroke-opacity=".22" stroke-width="1.5"><circle cx="900" cy="130" r="156"/><circle cx="900" cy="130" r="122"/><circle cx="900" cy="130" r="88"/><path d="M727 0v270M765 0v270M0 224h1000"/></g>
+  <g fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M856 96l-32 33 32 33m54-66l32 33-32 33m-23-79l-19 94"/></g>
+  <circle cx="778" cy="65" r="5" fill="#C9A6FF"/><circle cx="969" cy="196" r="5" fill="#68D9DE"/>
+  <rect x="53" y="47" width="52" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="52" y="97" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#C9A6FF">Olá, eu sou</text>
+  <text x="49" y="160" font-family="Arial,sans-serif" font-size="63" font-weight="bold" letter-spacing="-2" fill="#FFFFFF">Yasmim Pacheco</text>
+  <text x="53" y="200" font-family="Arial,sans-serif" font-size="27" font-weight="bold" fill="#D9D6ED">Estudante de Engenharia de Software</text>
+  <text x="53" y="250" font-family="Arial,sans-serif" font-size="19" fill="#B8DBE2">DESENVOLVIMENTO  ·  DADOS  ·  PROJETOS</text>
+</svg>
